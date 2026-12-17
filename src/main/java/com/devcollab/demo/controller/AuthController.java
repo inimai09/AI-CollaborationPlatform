@@ -7,7 +7,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.devcollab.demo.dto.RegisterRequest;
-import com.devcollab.demo.entity.User;
 import com.devcollab.demo.service.AuthService;
 
 import io.swagger.v3.oas.annotations.parameters.RequestBody;
@@ -26,7 +25,7 @@ public class AuthController {
     public ResponseEntity<String> register(
             @Valid @RequestBody RegisterRequest request) {
 
-        User user = authService.registerUser(
+        authService.registerUser(
                 request.getUsername(),
                 request.getEmail(),
                 request.getPassword()
