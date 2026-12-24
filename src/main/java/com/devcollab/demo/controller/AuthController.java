@@ -5,7 +5,6 @@ import com.devcollab.demo.dto.LoginRequest;
 import com.devcollab.demo.dto.RegisterRequest;
 import com.devcollab.demo.service.AuthService;
 
-import io.swagger.v3.oas.annotations.parameters.RequestBody;
 import jakarta.validation.Valid;
 
 import org.springframework.http.HttpStatus;

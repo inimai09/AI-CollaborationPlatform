@@ -48,7 +48,7 @@ public class SecurityConfig {
                 ).permitAll()
                 .anyRequest().authenticated()
             )
-
+            .formLogin(form -> form.disable())
             .oauth2Login(oauth -> oauth
                 .successHandler(oAuth2SuccessHandler)
             )
